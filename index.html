@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linh Vật Khỉ Con 3D — Three.js Mascot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body data-theme="warm">
+    <!-- Fullscreen 3D Canvas -->
+    <div id="canvas-container"></div>
+
+    <!-- Top-Left Brand & Live Status -->
+    <header class="hud-header glass">
+      <div class="brand-row">
+        <div class="brand-badge">🐵</div>
+        <div>
+          <h1>Khỉ Con Trợ Lý 3D</h1>
+          <p id="status-subtitle">Giơ tay vẫy chào thân thiện cực dễ thương</p>
+        </div>
+      </div>
+
+      <div class="camera-presets" role="group" aria-label="Góc máy">
+        <button class="cam-btn active" data-cam="threeQuarter">Góc 3/4</button>
+        <button class="cam-btn" data-cam="front">Mặt trước</button>
+        <button class="cam-btn" data-cam="side">Mặt nghiêng</button>
+        <button class="cam-btn" data-cam="back">Mặt sau</button>
+      </div>
+    </header>
+
+    <!-- Bottom-Left Interaction Hint -->
+    <div class="hud-hint glass">
+      <span>🖱️ Kéo để xoay 360° • Cuộn để zoom • Phím <strong>1–7</strong> đổi hoạt động • <strong>Space</strong> tạm dừng</span>
+    </div>
+
+    <!-- Right-Side Interactive Control Panel -->
+    <aside class="control-panel glass">
+      <section class="panel-section">
+        <div class="section-title">
+          <span>⚡ Hoạt động (Activities)</span>
+          <span class="badge-count">7 tư thế</span>
+        </div>
+        <div id="activity-grid" class="activity-grid"></div>
+      </section>
+
+      <section class="panel-section">
+        <div class="section-title">
+          <span>😊 Biểu cảm (Expressions)</span>
+          <span class="badge-count">Kết hợp tự do</span>
+        </div>
+        <div id="expression-grid" class="expression-grid"></div>
+      </section>
+
+      <section class="panel-section">
+        <div class="section-title">
+          <span>🎛️ Tùy chỉnh sân khấu</span>
+        </div>
+        <div class="toggles-row">
+          <button id="btn-play" class="toggle-btn active" title="Space">⏸️ Đang chạy</button>
+          <button id="btn-autorotate" class="toggle-btn">🔄 Tự xoay</button>
+          <button id="btn-bounce" class="toggle-btn active">🎈 Nhún nhảy</button>
+          <button id="btn-glow" class="toggle-btn active">✨ Hiệu ứng</button>
+        </div>
+        <div class="theme-row">
+          <span class="theme-label">Phông nền:</span>
+          <div class="theme-dots">
+            <button class="theme-dot active" data-theme="warm" title="Kem ấm áp"></button>
+            <button class="theme-dot" data-theme="mint" title="Xanh dịu mát"></button>
+            <button class="theme-dot" data-theme="night" title="Đêm ấm cúng"></button>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
